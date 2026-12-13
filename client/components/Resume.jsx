@@ -131,6 +131,12 @@ export default function Resume() {
             >
               💼 LinkedIn
             </a>
+            <a
+              href="/ai-graphql-lab/"
+              className="btn-hero btn-hero-outline"
+            >
+              🧪 AI + GraphQL Lab
+            </a>
           </div>
         </div>
       </section>
@@ -197,6 +203,7 @@ export default function Resume() {
           >
             💼 LinkedIn
           </a>
+          <a href="/ai-graphql-lab/">🧪 AI + GraphQL Lab</a>
         </div>
       </footer>
 
