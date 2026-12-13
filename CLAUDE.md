@@ -47,13 +47,15 @@ Two things ship from this repo:
    same deploy rules as `Code.gs`); `GAS_URL` in the component must be set to
    that deployment's `/exec` URL.
 
-4. **AI + GraphQL Lab** (static Next.js site) — served at `https://korada.in/ai-graphql-lab/`.
-   It is built in its own repo (`korada/ai-graphql-typescript-lab`, folder `web/`) and committed here
-   *prebuilt* in `client/static/ai-graphql-lab/`. `npm run build:prod` copies everything in
-   `client/static/` into `docs/` after webpack runs, because webpack cleans `docs/` first. That folder
-   also holds `.nojekyll`, which GitHub Pages needs to serve the `_next/` directory.
-   **To update it:** in the lab repo run `SITE_BASE_PATH=/ai-graphql-lab npm run site:build`, replace
-   `client/static/ai-graphql-lab/` with `web/out/`, run `npm run build:prod`, commit both.
+4. **AI + GraphQL Lab** (static React site) — served at `https://korada.in/ai-graphql-lab/`.
+   Same output shape as the pages above: plain `index.html` files plus one hashed JS bundle (and lazy
+   chunks and a CSS file) under `docs/ai-graphql-lab/`. It is built by esbuild in its own repo
+   (`korada/ai-graphql-typescript-lab`, folder `web/`) and the built files are committed here in
+   `client/static/ai-graphql-lab/`. `npm run build:prod` copies everything in `client/static/` into
+   `docs/` after webpack runs, because webpack cleans `docs/` first.
+   **To update it:** in the lab repo run `npm run site:publish -- <path-to-this-repo>/client/static/ai-graphql-lab`
+   (builds with base path `/ai-graphql-lab` and replaces only that folder), then here run
+   `npm run build:prod` and commit `client/static/` and `docs/` together.
 
    **Adding a new standalone page** is the same pattern: create a React component,
    add an entry in `webpack.config.js`, add a matching `HtmlWebpackPlugin` block,
