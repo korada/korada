@@ -1,5 +1,0 @@
-:HL["/ai-graphql-lab/_next/static/chunks/1ta2c48bhe7_f.css","style"]
-3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":{"n":"slug","t":"d","k":"07-solid","s":[]},"h":131168,"c":"$Q3"}]]
-1:[["children",{"s":"tutorials","h":262240,"c":"$Q2"}]]
-0:{"b":"mmRUGHZuYvX30lc8kwVHR","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
